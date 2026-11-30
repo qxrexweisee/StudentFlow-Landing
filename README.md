@@ -1,13 +1,37 @@
 # StudentFlow Landing
 
-Адаптивный лендинг Android-приложения StudentFlow.
+Адаптивный лендинг Android-приложения **StudentFlow** — учебного планировщика на Kotlin и Jetpack Compose.
 
-## Публикация
+## Опубликованный сайт
 
-Сайт автоматически публикуется через GitHub Actions при каждом push в `main`.
-
-GitHub Pages URL: https://qxrexweisee.github.io/StudentFlow-Landing/
+https://qxrexweisee.github.io/StudentFlow-Landing/
 
 ## Основной проект
 
 https://github.com/qxrexweisee/StudentFlow
+
+## Что представлено на сайте
+
+- описание назначения приложения;
+- основные возможности: задачи, поиск и фильтрация, календарь, напоминания и профиль;
+- обзор интерфейса и пользовательского сценария;
+- ссылки на исходный код Android-приложения.
+
+## Технологии
+
+- HTML5
+- CSS3 (адаптивная вёрстка)
+- JavaScript (мобильная навигация)
+- GitHub Pages и GitHub Actions для публикации
+
+## Локальный запуск
+
+Откройте `index.html` в браузере. Сборка и установка зависимостей не требуются.
+
+## Публикация
+
+Сайт автоматически публикуется через GitHub Actions при push в ветку `main`.
+
+Workflow: `.github/workflows/deploy.yml`
+
+Если публикация не обновилась сразу, проверьте вкладку **Actions** репозитория и статус последнего запуска workflow.
