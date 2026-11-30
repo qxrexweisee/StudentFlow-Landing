@@ -20,8 +20,7 @@ https://github.com/qxrexweisee/StudentFlow
 ## Технологии
 
 - HTML5
-- CSS3 (адаптивная вёрстка)
-- JavaScript (мобильная навигация)
+- CSS3 (адаптивная вёрстка и мобильная навигация)
 - GitHub Pages и GitHub Actions для публикации
 
 ## Локальный запуск
